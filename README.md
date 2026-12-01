@@ -131,15 +131,15 @@ Which stretch goals are you committing to, and which are you dropping?
 
 What will your 3-minute demo show? The path you'll walk through, including the new feature.
 
-| Time      | What we show                                                                                                  |
-| --------- | ------------------------------------------------------------------------------------------------------------- |
-| 0:00–0:20 | Start the program, pick option 4 to show an empty line and court                                              |
-| 0:20–1:00 | Register Lakers, Bulls, and Celtics, then try registering " lakers " again to show the duplicate rejection    |
-| 1:00–1:20 | Start match: Lakers vs Bulls, Celtics still waiting                                                           |
+| Time      | What we show                                                                                                   |
+| --------- | -------------------------------------------------------------------------------------------------------------- |
+| 0:00–0:20 | Start the program, pick option 4 to show an empty line and court                                               |
+| 0:20–1:00 | Register Lakers, Bulls, and Celtics, then try registering " lakers " again to show the duplicate rejection     |
+| 1:00–1:20 | Start match: Lakers vs Bulls, Celtics still waiting                                                            |
 | 1:20–1:50 | Finish match with bad input: a team not in the match, a blank name, and `maybe` for y/n; state does not change |
 | 1:50–2:20 | Finish with "Bulls" and `y`; status shows "Winner staying: Bulls", then start Bulls vs Celtics                 |
-| 2:20–2:40 | Finish with "Celtics" and `n`; court is empty, then try starting with no teams to show the failure            |
-| 2:40–3:00 | Run the JUnit tests and show all 42 passing                                                                   |
+| 2:20–2:40 | Finish with "Celtics" and `n`; court is empty, then try starting with no teams to show the failure             |
+| 2:40–3:00 | Run the JUnit tests and show all 42 passing                                                                    |
 
 Who does what? Which team member owns each remaining item.
 
@@ -151,26 +151,28 @@ Who does what? Which team member owns each remaining item.
 
 ## Attribution
 
-| File                | Team member(s)  | Contribution (how)                                       |
-| ------------------- | --------------- | -------------------------------------------------------- |
-| LinkedQueue         | Logan           | GenAI drafted w/ supervision                             |
-| Team                | Logan           | GenAI drafted w/ supervision                             |
-| Match               | Logan           | GenAI drafted w/ supervision                             |
-| Result              | Logan           | GenAI drafted w/ supervision                             |
-| CourtManager        | Logan           | GenAI drafted w/ supervision; D4 feature GenAI-assisted  |
-| ConsoleView         | Yabsira, Logan  | Yabsira wrote; Logan revised for D4 (GenAI-assisted)     |
-| GotNextController   | Yabsira, Logan  | Yabsira wrote; Logan revised for D4 (GenAI-assisted)     |
-| Main                | Logan           | GenAI drafted w/ supervision                             |
-| LinkedQueueTest     | Shalin, Logan   | Shalin wrote; Logan added interleaved test for D4        |
-| TeamTest            | Shalin          | GenAI drafted w/ supervision                             |
-| MatchTest           | Shalin          | GenAI drafted w/ supervision                             |
-| ResultTest          | Shalin          | GenAI drafted w/ supervision                             |
+| File                | Team member(s)           | Contribution (how)                                                                                                                          |
+| ------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| LinkedQueue         | Logan                    | GenAI drafted w/ supervision                                                                                                                |
+| Team                | Logan                    | GenAI drafted w/ supervision                                                                                                                |
+| Match               | Logan                    | GenAI drafted w/ supervision                                                                                                                |
+| Result              | Logan                    | GenAI drafted w/ supervision                                                                                                                |
+| CourtManager        | Logan                    | GenAI drafted w/ supervision; D4 feature GenAI-assisted                                                                                     |
+| ConsoleView         | Yabsira, Logan           | Yabsira wrote; Logan revised for D4 (GenAI-assisted)                                                                                        |
+| GotNextController   | Yabsira, Logan           | Yabsira wrote; Logan revised for D4 (GenAI-assisted)                                                                                        |
+| Main                | Logan                    | GenAI drafted w/ supervision                                                                                                                |
+| LinkedQueueTest     | Shalin, Logan            | Shalin wrote; Logan added interleaved test for D4                                                                                           |
+| TeamTest            | Shalin                   | GenAI drafted w/ supervision                                                                                                                |
+| MatchTest           | Shalin                   | GenAI drafted w/ supervision                                                                                                                |
+| ResultTest          | Shalin                   | GenAI drafted w/ supervision                                                                                                                |
 | CourtManagerTest    | Yabsira, Jonathan, Logan | Yabsira: original tests, GenAI drafted w/ supervision. Jonathan: winner-stays-on tests, GenAI drafted w/ supervision. Logan: one extra test |
-| README - Reflection | Jonathan, Logan | GenAI drafted w/ supervision                             |
-| README - Next Steps | Jonathan, Logan | GenAI drafted w/ supervision                             |
-| README              | _ALL_           | GenAI assisted                                           |
+| README - Reflection | Jonathan, Logan          | GenAI drafted w/ supervision                                                                                                                |
+| README - Next Steps | Jonathan, Logan          | GenAI drafted w/ supervision                                                                                                                |
+| README              | _ALL_                    | GenAI assisted                                                                                                                              |
 
 GenAI note: used ChatGPT to build the project skeleton and write the five model classes from our Deliverable 2 method signatures, and later asked it to compare the code with our spec and explain some methods so I could understand them myself. I kept the code after checking it against the spec and running it with normal and bad input, and I also kept two changes it made on its own (moving `TEAM_SIZE` into `Team` and adding a private `isTaken()` helper) because they fit our design. It helped me write the code quickly in our old project's style, but it did not help with team decisions, and its design changes meant I had to track what changed for the Reflection.
+
+GenAI note (since D4): Logan Moon used Claude to ask what key words do I search for a google slide template on a website ‘Slidesgo’ and also translate the chat to English since I talked to Claude in my language (Korean) and save it as a pdf. After finding one, I asked it to make a skeleton without details by giving the rubric to make sure I have everything. I kept a few pages but some of the pages needed to be edited so I changed the fonts, titles, and some words. It helped me save time for editing the template I imported from the website.
 
 ## Authors
 
